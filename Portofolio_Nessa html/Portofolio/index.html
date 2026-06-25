@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Nessa</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #f5f7fa;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      animation: fadeDown 1s ease;
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+      animation: zoomIn 1.2s ease;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeUp 1s forwards;
+    }
+
+    section:nth-child(even) {
+      animation-delay: 0.3s;
+    }
+
+    h2 {
+      color: #2575fc;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #2575fc;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #6a11cb;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: white;
+    }
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeDown {
+      from {
+        opacity: 0;
+        transform: translateY(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes zoomIn {
+      from {
+        transform: scale(0.7);
+        opacity: 0;
+      }
+      to {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="../aset/image.jpeg">
+  <h1>Nessa Nirmala Pratama</h1>
+  <p>Mahasiswa Teknik Informatika | Web Developer | Entrepreneur</p>
+</header>
+
+<section>
+  <h2>Tentang Saya</h2>
+  <div class="card">
+    <p>Saya adalah mahasiswa Teknik Informatika yang memiliki minat dalam pengembangan web, machine learning, dan bisnis kuliner khususnya dessert.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Keahlian</h2>
+  <div class="card">
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Python (Machine Learning Dasar)</li>
+      <li>Database (MySQL)</li>
+      <li>UI/UX Design</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Proyek</h2>
+  <div class="card">
+    <h3>Prediksi Cuaca Naive Bayes</h3>
+    <p>Proyek machine learning untuk memprediksi kondisi cuaca menggunakan metode Naive Bayes.</p>
+    <a href="project.html" class="btn">Lihat Detail</a>
+  </div>
+  <div class="card">
+    <h3>Usaha Dessert</h3>
+    <p>Pengembangan bisnis kuliner berbasis dessert seperti puding, roti, dan olahan pisang.</p>
+    <a href="project.html" class="btn">Lihat Detail</a>
+  </div>
+</section>
+
+<section>
+  <h2>Kontak</h2>
+  <div class="card">
+    <p>Email: nessanirmala29@email.com</p>
+    <p>GitHub: https://github.com/nessanp</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Nessa Nirmala Pratama</p>
+</footer>
+
+</body>
+</html>
